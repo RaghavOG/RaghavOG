@@ -1,192 +1,317 @@
-# Hi there! 👋 I'm Raghav Singla
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub+profile!;Full+Stack+%26+AI+Engineer;Building+Agentic+AI+Systems;Kubernetes+%26+Cloud-Native+Dev;Technical+Writer+%26+Blogger;Shipping+Production+Systems" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2196F3&height=200&section=header&text=Raghav%20Singla&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Generative%20AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20RAG%20%E2%80%A2%20Cloud-Native&descAlignY=58&descSize=18" alt="Raghav Singla" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=2196F3&center=true&vCenter=true&width=520&lines=Generative+AI+Engineer;Building+Agentic+AI+%26+Multi-Agent+Systems;RAG+%C2%B7+GraphRAG+%C2%B7+LLMOps;Kubernetes+%26+Cloud-Native+Infra;Technical+Writer+%26+Blogger;Shipping+Production+AI+Systems" alt="Typing SVG" />
+
+<p>
+  <a href="https://www.raghavsingla.tech"><img src="https://img.shields.io/badge/Portfolio-raghavsingla.tech-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/singlaraghav"><img src="https://img.shields.io/badge/LinkedIn-singlaraghav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.raghavsingla.tech/blog"><img src="https://img.shields.io/badge/Blog-Read-FF5722?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
+  <a href="mailto:04raghavsingla28@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 </div>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
 
-I'm a **Full Stack & AI Engineer** passionate about building scalable, production-grade systems that combine modern web technologies with cutting-edge AI. I specialize in **agentic AI**, **RAG pipelines**, and **cloud-native architectures**.
+I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-agent systems** and **RAG / GraphRAG** platforms with **LangGraph**, **MCP** and LLM security guardrails. I work end to end, from Python/FastAPI and TypeScript/Next.js services to Docker and Kubernetes on Azure and AWS, with LLM observability and evals built in.
 
-### 🔨 Currently Building
-
-**Medpal** — Conversational pharmacy bot at **Bajaj Finserv Health**  
-Enabling users to order medicines via chat with full-stack conversational flows and backend integrations.
-
-- 🏥 Full Stack Intern at **Bajaj Finserv Health** *(May 2026 – Present)*
-- ⚙️ Building production-grade Agentic AI systems with **LangGraph, MCP**, and cloud infrastructure
-- 🎓 4th Year B.E. in CSE-AI at **Chitkara University** *(Aug 2023 – June 2027)* · CGPA: **8.91** *(till 5th sem)*
-- ✍️ Technical blogger at **[raghavsingla.tech](https://www.raghavsingla.tech/blog)** — demystifying complex systems
-- 💬 Ask me about **Next.js, Node.js, AI Agents, LangChain, Kubernetes, ArgoCD, System Design**
-- 📫 Reach me: **04raghavsingla28@gmail.com**
+- 💼 **Software Engineer Intern** at **Bajaj Finserv Health** *(May 2026 – Present)*: shipping MedPal, an AI pharmacy assistant with 50+ LLM tools
+- 🔭 Currently building **[Forge](https://github.com/RaghavOG/agent-harness)**, an agentic AI coding harness that turns a bug report into a tested pull request
+- 🎓 **B.E. in CSE (AI)** at **Chitkara University** *(Aug 2023 – June 2027)* · CGPA **9.03**
+- ✍️ Technical blogger at **[raghavsingla.tech/blog](https://www.raghavsingla.tech/blog)**, explaining how real systems work under the hood
+- 💬 Ask me about **AI Agents, LangGraph, MCP, RAG & GraphRAG, LLM Evals, Next.js, Kubernetes, ArgoCD, System Design**
 - ⚡ Fun fact: **I love listening to music while coding!**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+#### 🧠 LLMs & Generative AI
 
-### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square" alt="Azure OpenAI" />
+  <img src="https://img.shields.io/badge/Amazon_Bedrock-FF9900?style=flat-square" alt="Amazon Bedrock" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" alt="DeepSeek" />
+</p>
 
-### Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Bruno](https://img.shields.io/badge/Bruno-FF6B35?style=for-the-badge&logoColor=white)
+<sub>Generative AI · LLMs · Prompt Engineering · Context Engineering · Intelligent Model Routing · Multimodal AI · Conversational AI · Multilingual AI</sub>
 
-### AI & Machine Learning
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-FF6B6B?style=for-the-badge&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_Servers-000000?style=for-the-badge&logoColor=white)
+#### 🤖 Agentic AI & Orchestration
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-000000?style=for-the-badge&logo=drizzle&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Agents SDK" />
+  <img src="https://img.shields.io/badge/Claude_Agent_SDK-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Agent SDK" />
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+</p>
 
-### Observability & Monitoring
-![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elasticstack&logoColor=white)
-![ClickStack](https://img.shields.io/badge/ClickStack-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
-![Langfuse](https://img.shields.io/badge/Langfuse-7C3AED?style=for-the-badge&logoColor=white)
-![DB Monitoring](https://img.shields.io/badge/DB_Monitoring-2496ED?style=for-the-badge&logo=databricks&logoColor=white)
+<sub>Agentic AI · AI Agents · Multi-Agent Systems · Multi-Agent Orchestration · MCP (Model Context Protocol) · Tool/Function Calling · Dynamic Tool Loading · Human-in-the-Loop</sub>
 
-### DevOps & Cloud
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+#### 🔎 RAG, GraphRAG & Search
+
+<p>
+  <img src="https://img.shields.io/badge/LlamaIndex-000000?style=flat-square" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/Vespa-1A1A1A?style=flat-square" alt="Vespa" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Weaviate-00A142?style=flat-square" alt="Weaviate" />
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Cohere_Rerank-39594D?style=flat-square" alt="Cohere Rerank" />
+</p>
+
+<sub>Advanced RAG · Multimodal RAG · GraphRAG · Hybrid Search · BM25 · Dense Vector Search · Semantic Search · Cross-Encoder Reranking · Embeddings · HNSW · Vector Quantization · HyDE</sub>
+
+#### 📄 Document AI & Data
+
+<p>
+  <img src="https://img.shields.io/badge/Azure_Document_Intelligence-0078D4?style=flat-square" alt="Azure Document Intelligence" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+
+<sub>Document Ingestion · Layout-Aware Chunking · Table & Layout Extraction · OCR · Translation Memory · Glossary-Aware Prompting · Feature Engineering</sub>
+
+#### 📈 LLMOps & Evaluation
+
+<p>
+  <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square&logo=langfuse&logoColor=white" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+</p>
+
+<sub>LLM-as-a-Judge · LLM & RAG Evaluation · Precision@K · Recall@K · NDCG@K · MAP · Prompt Registry · Observability</sub>
+
+#### 🛡️ AI Security & Governance
+
+<p>
+  <img src="https://img.shields.io/badge/OWASP_LLM_Top_10-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP LLM Top 10" />
+  <img src="https://img.shields.io/badge/OAuth-EB5424?style=flat-square&logo=auth0&logoColor=white" alt="OAuth" />
+</p>
+
+<sub>AI/LLM Security · Prompt Injection Defense & Detection · Guardrails · PII Redaction · RBAC · Scoped Permissions · Audit Logging · Data Privacy</sub>
+
+#### ⚙️ Backend & Distributed Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+</p>
+
+<sub>REST APIs · Microservices Architecture · Distributed Systems · Multi-Tenant Architecture · Tenant-Aware Routing · Redis (Pub/Sub)</sub>
+
+#### ☁️ Cloud, DevOps & Infra
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Azure" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+</p>
+
+<sub>CI/CD · Zero-Downtime Deployment · Cloud-Native Architecture · AWS (EC2 Spot Instances, S3, STS)</sub>
+
+
+<details>
+<summary><b>🧰 Also worked with</b></summary>
+<br />
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" alt="Milvus" />
+  <img src="https://img.shields.io/badge/Chroma-FF6446?style=flat-square" alt="Chroma" />
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elasticstack&logoColor=white" alt="ELK Stack" />
+  <img src="https://img.shields.io/badge/ClickStack-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickStack" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Bruno-F4AA41?style=flat-square" alt="Bruno" />
+</p>
+
+</details>
 
 ---
 
 ## 💼 Experience
 
-### 🏥 **Full Stack Intern | Bajaj Finserv Health Limited** *(May 2026 – Present)*
-- Building conversational medicine ordering flows for **Medpal**, a pharmacy bot serving users at scale via chat
-- Developing full-stack features and integrating backend services for a seamless healthcare experience
-- Monitoring with **Langfuse** and traces using **ClickStack**
+### 🏥 Software Engineer Intern · Bajaj Finserv Health Limited
+<sub>May 2026 – Present</sub>
 
-### 🏢 **Full Stack Developer Intern | The Brain Burners** *(Jan 2025 – Apr 2025)*
-- Architected a scalable freelance marketplace using Next.js, Node.js, and MongoDB with role-based authentication, improving backend performance by 30%
-- Integrated Gemini AI for personalized skill-verification tests, increasing evaluation accuracy by 40%
-- Built automated reservation and payment system with Stripe, reducing manual workload by 60%
+**MedPal: AI Pharmacy Assistant**
+- Built a production pharmacy agent on **LangGraph** and **FastAPI** orchestrating **50+ LLM tools**; dynamic tool discovery and context engineering cut prompt tokens by **10×** and lowered latency, with **Langfuse** tracing.
+- Built a prescription **Document AI** pipeline with OCR and layout-aware parsing to extract medicines and dosages, match them to the pharmacy catalog, and check file metadata to flag tampered or fake uploads.
+- Secured the agent with guardrails, prompt-injection detection, PII redaction and RBAC; routed requests across OpenAI and Gemini by task to balance cost and accuracy.
 
-### 🌐 **Web Team Member | Open Source Chandigarh** *(Sept 2024 – Sept 2025)*
-- Developed responsive websites for national-level hackathons with 300+ participants
-- Integrated MongoDB and Cloudinary for data and media management
+**Template Whitelisting Agent: Multilingual Multi-Agent Pipeline**
+- Built a **LangGraph** pipeline that automates the full lifecycle of **1,000+ WhatsApp/SMS templates**: vendor submission, approval tracking, live verification and release to production for all product teams.
+- Tracked vendor approvals with **Azure Service Bus** and exponential backoff with jitter; after approval, the agent sends a test message, confirms its delivery report (DLR), then publishes the template to the production database.
+- Routed marketing templates through AI rephrasing with a PM approval gate, plus multilingual translation, LLM-as-a-Judge checks and PostgreSQL checkpointing.
 
-### 🏅 **Technical Team Member | IEEE-CUIET** *(Sept 2024 – Sept 2025)*
-- Led development of IEEE-CIET and HackWithHer websites using Next.js
-- Built admin dashboards and registration systems used by 1,000+ students
+**CI/CD Optimization**
+- Reduced build and deployment times by up to **78%** using Azure Service Operator, Helm, Docker Buildx and ArgoCD.
+- Delivered an internal tech talk on AI engineering to **50+ engineers**.
+
+<details>
+<summary><b>Earlier experience</b></summary>
+<br />
+
+**Full Stack Developer Intern · The Brain Burners** <sub>(Jan 2025 – Apr 2025)</sub>
+- Architected a freelance marketplace with Next.js, Node.js and MongoDB with role-based authentication, improving backend performance by 30%.
+- Integrated Gemini AI for personalized skill-verification tests, increasing evaluation accuracy by 40%.
+- Built an automated reservation and payment system with Stripe, reducing manual workload by 60%.
+
+**Web Team Member · Open Source Chandigarh** <sub>(Sept 2024 – Sept 2025)</sub>
+- Developed responsive websites for national-level hackathons with 300+ participants, using MongoDB and Cloudinary for data and media.
+
+**Technical Team Member · IEEE-CUIET** <sub>(Sept 2024 – Sept 2025)</sub>
+- Led development of the IEEE-CIET and HackWithHer websites in Next.js, with admin dashboards and registration systems used by 1,000+ students.
+
+</details>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🧠 **DeepDSA** – AI Competitive Programming Platform
-**Tech Stack:** Next.js, Redis, PostgreSQL, MongoDB, Judge0, Docker
+### 🛠️ [Forge: Agentic AI Coding Harness](https://github.com/RaghavOG/agent-harness)
+<sub>Python · LiteLLM · LangGraph · FastAPI · Docker · PostgreSQL/SQLite · Next.js · TypeScript</sub>
 
-- Architected microservices-based platform designed to scale to millions of users
-- Built AI Voice Interviewer using speech-to-text + LLMs for real-time interactive coding interviews
-- Implemented problem management, editorial tools, dashboards, and real-time code execution engine
+- Built from scratch in Python: an LLM agent loop with tool calling that turns a bug report into a **tested patch or GitHub pull request**.
+- Evaluation harness: resolved **8/8** in-house bug cases with zero regressions, averaging **$0.0074**, 6.6 steps and 25 seconds per fix.
+- Multi-model routing with tiered selection, automatic escalation, fallback chains, circuit breaker and API key rotation (OpenAI, Gemini, Groq, OpenRouter).
+- Hybrid code retrieval with tree-sitter AST chunking, BM25, exact and vector search fused by RRF: **recall@10 of 1.00** and **MRR of 0.88** on the eval set.
+- Runs code in network-isolated Docker sandboxes with prompt-injection guardrails and secret redaction; the agent can finish only when the full test suite passes on the exact final files.
 
-### 🤖 **DevOps Agent** – Autonomous Deployment Assistant
-**Tech Stack:** LangGraph, LangSmith, MCP, AWS, Docker, Kubernetes
+### 🔎 [Advanced RAG: Self-Correcting & GraphRAG Engine](https://github.com/RaghavOG/advance-rag)
+<sub>LangGraph · FastAPI · Next.js · Neo4j · Qdrant · LangSmith</sub>
 
-- Built an LLM-driven agent to automate deployments across AWS, GCP, and Azure
-- Enabled natural-language deployment workflows for CI/CD and infrastructure provisioning
-- Integrated cloud providers for autonomous system management
+- 7-node LangGraph RAG engine with hybrid search (BM25 + HNSW + RRF), cross-encoder reranking, HyDE query rewriting, parent/child chunking, Neo4j GraphRAG, claim verification and OWASP LLM Top 10 prompt-injection defense.
+- Async ingestion (SHA-256 idempotency, SimHash dedup, Web/S3/Notion/Drive) indexing **113k chunks** at ~1,170 docs/min across 6 vector stores, with PII redaction and LangSmith tracing.
+- Evaluated with Precision@K, Recall@K, NDCG@K, MAP and LLM-as-a-Judge: **4.90/5 faithfulness**, 4.95/5 relevance, 4.80/5 correctness; 133 tests and GitHub Actions CI.
 
-### ☁️ **S3 Clone** – AI-Powered AWS Management Platform
-**Live:** [s3.raghavsingla.tech](https://s3.raghavsingla.tech/) · **Tech Stack:** AWS STS, SSM, S3, EC2, Redis, LangGraph
+### 🧭 [ToolScout: Dynamic MCP Tool Discovery](https://github.com/RaghavOG/Toolscout)
+<sub>Python · FastMCP · FastAPI · SQLite · OpenAI Embeddings</sub>
 
-- Implemented secure access via **AWS STS AssumeRole** — temporary credentials only, no long-term key storage
-- Designed a **tool-based execution layer** that blocks direct AI-to-cloud interaction for safer automation
-- Built a unified dashboard for **multi-account S3 management** plus S3 and EC2 resource control
-- Enabled **remote EC2 command execution** through AWS Systems Manager (SSM) via natural language
-- Added **Redis-backed rate limiting** and system control for production-grade reliability
+- MCP server that lets agents search, load and call approved Python functions on demand; an AST-based analyzer generates tool schemas and flags data-changing code without executing it.
+- In a 100-tool benchmark, cut tokens per task by **84%** and raised correct tool calls from 75.6% to **88.9%**; top-5 retrieval hit **98.5%** across 1,000 tools.
+
+### 📓 DevLogger: GenAI Work Journal with GraphRAG
+<sub>RAG · GraphRAG · HNSW · BM25 · MCP · GitHub & Azure DevOps</sub>
+
+- A work journal for developers: log bugs, tasks and notes per repo, import repositories and work items from GitHub or Azure DevOps, then ask *"did I ever fix a bug like this?"* and get cited answers.
+- GraphRAG with LLM-based entity and relation extraction, dense + BM25 retrieval with RRF, reranking and multi-hop graph traversal, plus an MCP server so AI agents log work to the right item.
+
+### ☁️ [AWS Agent: S3 & EC2 Management](https://github.com/RaghavOG/aws-s3-helper-dashboard)
+<sub>TypeScript · Next.js · AWS SDK · Redis · Live: [s3.raghavsingla.tech](https://s3.raghavsingla.tech/)</sub>
+
+- AI agent that manages AWS S3 and EC2 from natural language, with human-in-the-loop approval for destructive, billable and shell actions.
+- Cross-account access with STS AssumeRole and External IDs (no customer keys stored), presigned uploads, Redis rate limiting and audit logging.
 
 ---
 
-## 📦 Other Projects
+## 📦 Open Source Packages
+
+| Package | Registry | What it does |
+|---|---|---|
+| **[memmix](https://github.com/RaghavOG/Memmix)** | [![npm](https://img.shields.io/npm/v/memmix?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/memmix) [![PyPI](https://img.shields.io/pypi/v/memmix?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/memmix/) | CLI to collect, redact and sync AI coding conversations from Antigravity, Claude Code and OpenAI Codex to your own private GitHub repo, MongoDB or PostgreSQL. Node and Python CLIs plus a Next.js dashboard. |
+| **[rag-python](https://github.com/RaghavOG/rag-python)** | [![PyPI](https://img.shields.io/pypi/v/rag-python?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/rag-python/) | Production-grade RAG for Python: document ingestion, hybrid search, streaming, multi-LLM and guardrails, with a CLI and Python API. |
+| **complete-auth-system** | [![npm](https://img.shields.io/npm/v/complete-auth-system?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/complete-auth-system) | CLI that sets up a full auth system for MERN projects: registration, email verification, 2FA, OTP login and account lockout. |
+| **mern-vite-shadcn-template** | [![npm](https://img.shields.io/npm/v/mern-vite-shadcn-template?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/mern-vite-shadcn-template) | MERN stack template with frontend and backend boilerplate. |
+| **vite-tailwind-starter** | [![npm](https://img.shields.io/npm/v/vite-tailwind-starter?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/vite-tailwind-starter) | Vite starter template with Tailwind CSS. |
+| **vite-shadcn-starter** | [![npm](https://img.shields.io/npm/v/vite-shadcn-starter?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/vite-shadcn-starter) | Vite starter template with shadcn/ui installed. |
+
+<details>
+<summary><b>🗂️ More projects</b></summary>
+<br />
 
 | Project | Stack | Summary |
-|---------|-------|---------|
-| **Justifi** | LangGraph, RAG, MCP | Agentic legal assistant with RAG + citations over 10,000+ documents |
-| **Skillzy** | Next.js, MongoDB, Gemini AI | Freelance marketplace with AI skill-verification and Stripe payments |
-| **LogoGenix** | Hugging Face, Gemini, Clerk | AI logo generator — [logo-genix.vercel.app](https://logo-genix.vercel.app) |
-| **HackWithHer** | Next.js, MongoDB, Cloudinary | National hackathon site for 500+ participants — [hack-with-her.in](https://hack-with-her.in/) |
+|---|---|---|
+| **DeepDSA** | Next.js, Redis, PostgreSQL, MongoDB, Judge0, Docker | AI competitive programming platform with an AI voice interviewer and real-time code execution |
+| **DevOps Agent** | LangGraph, LangSmith, MCP, AWS, Docker, Kubernetes | LLM-driven agent for natural-language deployments across AWS, GCP and Azure |
+| **Justifi** | LangGraph, RAG, MCP | Agentic legal assistant with RAG and citations over 10,000+ documents |
+| **Skillzy** | Next.js, MongoDB, Gemini AI | Freelance marketplace with AI skill verification and Stripe payments |
+| **LogoGenix** | Hugging Face, Gemini, Clerk | AI logo generator · [logo-genix.vercel.app](https://logo-genix.vercel.app) |
+| **HackWithHer** | Next.js, MongoDB, Cloudinary | National hackathon site for 500+ participants · [hack-with-her.in](https://hack-with-her.in/) |
+
+</details>
 
 ---
 
 ## ✍️ Latest Blog Posts
 
-I write technical deep-dives explaining how complex systems work under the hood. Check out my latest posts:
+| Title | Topics |
+|---|---|
+| [How OTP Authentication Works in Real Systems](https://www.raghavsingla.tech/blog/how-otp-authentication-works-in-real-systems) | Security, Backend Architecture |
+| [How QR Codes Actually Store Information](https://www.raghavsingla.tech/blog/how-qr-codes-actually-store-information) | Encoding, Data Structures |
+| [How Google Authenticator Codes Work Without Internet](https://www.raghavsingla.tech/blog/how-google-authenticator-codes-work-without-internet) | 2FA, TOTP, Cryptography |
+| [How Tor Browser Works](https://www.raghavsingla.tech/blog/how-tor-browser-works) | Networking, Privacy, Security |
+| [The Tech Behind UUIDs](https://www.raghavsingla.tech/blog/the-tech-behind-uuids) | System Design, Distributed Systems |
+| [Git Demystified: How It Tracks, Stores, and Merges Your Code](https://www.raghavsingla.tech/blog/git-demystified) | Version Control, Data Structures |
+| [How Google Docs Works](https://www.raghavsingla.tech/blog/how-google-docs-works) | Real-time Collaboration, System Design |
 
-| Title | Topics | Link |
-|-------|--------|------|
-| **How OTP Authentication Works in Real Systems** | Security, Backend Architecture | [Read →](https://www.raghavsingla.tech/blog/how-otp-authentication-works-in-real-systems) |
-| **How QR Codes Actually Store Information** | Encoding, Data Structures | [Read →](https://www.raghavsingla.tech/blog/how-qr-codes-actually-store-information) |
-| **How Google Authenticator Codes Work Without Internet** | 2FA, TOTP, Cryptography | [Read →](https://www.raghavsingla.tech/blog/how-google-authenticator-codes-work-without-internet) |
-| **How Tor Browser Works** | Networking, Privacy, Security | [Read →](https://www.raghavsingla.tech/blog/how-tor-browser-works) |
-| **The Tech Behind UUIDs** | System Design, Distributed Systems | [Read →](https://www.raghavsingla.tech/blog/the-tech-behind-uuids) |
-| **Git Demystified: How It Tracks, Stores, and Merges Your Code** | Version Control, Data Structures | [Read →](https://www.raghavsingla.tech/blog/git-demystified) |
-| **How Google Docs Works** | Real-time Collaboration, System Design | [Read →](https://www.raghavsingla.tech/blog/how-google-docs-works) |
-
-📚 **Read all my blogs at:** [raghavsingla.tech/blog](https://www.raghavsingla.tech/blog)
+📚 **All posts:** [raghavsingla.tech/blog](https://www.raghavsingla.tech/blog)
 
 ---
 
 ## 🏆 Achievements
 
-- 📦 **Published 4 NPM packages** used by developers worldwide — **1,000+ downloads** across multiple packages
-  - `complete-auth-system`
-  - `mern-vite-shadcn-template`
-  - `vite-tailwind-starter`
-  - `vite-shadcn-starter`
-- 🥇 **SIH College Level Round Qualifiers 2023**
-- 🏅 **Finalists – HackIndia Web3 Hackathon**
+- 🏅 **Finalist**, HackIndia Web3 Hackathon
+- 🥇 **SIH 2023** College Level Round Qualifier
+- 🎤 Delivered an internal tech talk on AI engineering to **50+ engineers** at Bajaj Finserv Health
+- 📦 Published **memmix** (npm + PyPI), **rag-python** (PyPI) and **4 npm developer toolkits** with **1,000+ downloads**
 
 ---
 
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RaghavOG&theme=radical&hide_border=true" alt="GitHub Streak" height="165">
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaghavOG&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph">
+  <img src="https://streak-stats.demolab.com/?user=RaghavOG&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaghavOG&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 </div>
 
 ---
@@ -195,47 +320,19 @@ I write technical deep-dives explaining how complex systems work under the hood.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/singlaraghav)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/singlaraghav)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.raghavsingla.tech)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/RaghavOG)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/RaghavOG)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/raghav_0728)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:04raghavsingla28@gmail.com)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@04raghavsingla28)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:04raghavsingla28@gmail.com)
+
+<sub>💻 Dell G15 · NVIDIA RTX 3060 · Windows + Ubuntu</sub>
+
+I enjoy building products that solve real engineering problems. If you'd like to collaborate, discuss architecture, or build something ambitious, let's connect.
+
+<img src="https://komarev.com/ghpvc/?username=RaghavOG&style=flat-square&color=2196F3&label=Profile+views" alt="Profile views" />
 
 </div>
 
----
-
-## 💻 Development Setup
-
-![DELL](https://img.shields.io/badge/DELL-G15%20Laptop-E2231A?style=for-the-badge&logo=dell&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/NVIDIA-RTX%203060-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
----
-
-## 💭 Random Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote">
-</div>
-
----
-
-<div align="center">
-
-I enjoy building products that solve real engineering problems.
-
-If you'd like to collaborate, discuss architecture, or build something ambitious, let's connect.
-
-**Visitors Count**  
-![VisitorCount](https://profile-counter.glitch.me/RaghavOG/count.svg)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer Wave">
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2196F3,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer" width="100%" />
