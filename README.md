@@ -20,7 +20,7 @@
 I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-agent systems** and **RAG / GraphRAG** platforms with **LangGraph**, **MCP** and LLM security guardrails. I work end to end, from Python/FastAPI and TypeScript/Next.js services to Docker and Kubernetes on Azure and AWS, with LLM observability and evals built in.
 
 - 💼 **Software Engineer Intern** at **Bajaj Finserv Health** *(May 2026 – Present)*: shipping MedPal, an AI pharmacy assistant with 50+ LLM tools
-- 🔭 Currently building **[Forge](https://github.com/RaghavOG/agent-harness)**, an agentic AI coding harness that turns a bug report into a tested pull request
+- 🔭 Currently building **Forge**, an agentic AI coding harness that turns a bug report into a tested pull request
 - 🎓 **B.E. in CSE (AI)** at **Chitkara University** *(Aug 2023 – June 2027)* · CGPA **9.03**
 - ✍️ Technical blogger at **[raghavsingla.tech/blog](https://www.raghavsingla.tech/blog)**, explaining how real systems work under the hood
 - 💬 Ask me about **AI Agents, LangGraph, MCP, RAG & GraphRAG, LLM Evals, Next.js, Kubernetes, ArgoCD, System Design**
@@ -217,7 +217,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 
 ## 🚀 Featured Projects
 
-### 🛠️ [Forge: Agentic AI Coding Harness](https://github.com/RaghavOG/agent-harness)
+### 🛠️ Forge: Agentic AI Coding Harness
 <sub>Python · LiteLLM · LangGraph · FastAPI · Docker · PostgreSQL/SQLite · Next.js · TypeScript</sub>
 
 - Built from scratch in Python: an LLM agent loop with tool calling that turns a bug report into a **tested patch or GitHub pull request**.
@@ -226,30 +226,48 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - Hybrid code retrieval with tree-sitter AST chunking, BM25, exact and vector search fused by RRF: **recall@10 of 1.00** and **MRR of 0.88** on the eval set.
 - Runs code in network-isolated Docker sandboxes with prompt-injection guardrails and secret redaction; the agent can finish only when the full test suite passes on the exact final files.
 
-### 🔎 [Advanced RAG: Self-Correcting & GraphRAG Engine](https://github.com/RaghavOG/advance-rag)
+### 🔎 Advanced RAG: Self-Correcting & GraphRAG Engine
 <sub>LangGraph · FastAPI · Next.js · Neo4j · Qdrant · LangSmith</sub>
 
 - 7-node LangGraph RAG engine with hybrid search (BM25 + HNSW + RRF), cross-encoder reranking, HyDE query rewriting, parent/child chunking, Neo4j GraphRAG, claim verification and OWASP LLM Top 10 prompt-injection defense.
 - Async ingestion (SHA-256 idempotency, SimHash dedup, Web/S3/Notion/Drive) indexing **113k chunks** at ~1,170 docs/min across 6 vector stores, with PII redaction and LangSmith tracing.
 - Evaluated with Precision@K, Recall@K, NDCG@K, MAP and LLM-as-a-Judge: **4.90/5 faithfulness**, 4.95/5 relevance, 4.80/5 correctness; 133 tests and GitHub Actions CI.
 
-### 🧭 [ToolScout: Dynamic MCP Tool Discovery](https://github.com/RaghavOG/Toolscout)
+### 🧭 ToolScout: Dynamic MCP Tool Discovery
 <sub>Python · FastMCP · FastAPI · SQLite · OpenAI Embeddings</sub>
 
 - MCP server that lets agents search, load and call approved Python functions on demand; an AST-based analyzer generates tool schemas and flags data-changing code without executing it.
 - In a 100-tool benchmark, cut tokens per task by **84%** and raised correct tool calls from 75.6% to **88.9%**; top-5 retrieval hit **98.5%** across 1,000 tools.
 
-### 📓 DevLogger: GenAI Work Journal with GraphRAG
+### 📓 [DevLogger: GenAI Work Journal with GraphRAG](https://github.com/RaghavOG/dev-logger)
 <sub>RAG · GraphRAG · HNSW · BM25 · MCP · GitHub & Azure DevOps</sub>
 
 - A work journal for developers: log bugs, tasks and notes per repo, import repositories and work items from GitHub or Azure DevOps, then ask *"did I ever fix a bug like this?"* and get cited answers.
 - GraphRAG with LLM-based entity and relation extraction, dense + BM25 retrieval with RRF, reranking and multi-hop graph traversal, plus an MCP server so AI agents log work to the right item.
 
-### ☁️ [AWS Agent: S3 & EC2 Management](https://github.com/RaghavOG/aws-s3-helper-dashboard)
-<sub>TypeScript · Next.js · AWS SDK · Redis · Live: [s3.raghavsingla.tech](https://s3.raghavsingla.tech/)</sub>
+### ☁️ [S3Pixels: AWS S3 & EC2 Agent](https://s3.raghavsingla.tech/)
+<sub>TypeScript · Next.js · AWS SDK · Redis · 🌐 [Live](https://s3.raghavsingla.tech/) · 💻 [Code](https://github.com/RaghavOG/aws-s3-helper-dashboard)</sub>
 
 - AI agent that manages AWS S3 and EC2 from natural language, with human-in-the-loop approval for destructive, billable and shell actions.
 - Cross-account access with STS AssumeRole and External IDs (no customer keys stored), presigned uploads, Redis rate limiting and audit logging.
+
+---
+
+## 🌐 Live Projects
+
+| Project | Links | What it is |
+|---|---|---|
+| **CSVee** | [Live](https://csvee.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/csv-viewer) | Infinite 2D canvas workspace for CSVs: view 500k+ rows, visually join tables and evaluate formulas, all client-side |
+| **Toolsly** | [Live](https://toolsly.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/Toolsly) | Local-first workspace of 70+ developer tools (JSON, Base64, JWT, regex and more) that run in the browser |
+| **memmix** | [Live](https://memmix.raghavsingla.tech/) | Archive and handoff hub for AI coding conversations across tools and devices |
+| **PrepTrack** | [Live](https://preptrack.raghavsingla.tech/) | Interview prep cockpit for DSA, low- and high-level system design, a private notes vault and spaced repetition |
+| **SQL Labs** | [Live](https://sql.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/sql-labs) | Interactive SQL learning playground with guided lessons, sandboxed queries and instant feedback |
+| **System Design Notes** | [Live](https://systemdesign.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/system-design-notes) | System design study notes in 12 progressive steps, from fundamentals to real-world case studies |
+| **Operating Systems Notes** | [Live](https://os.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/operating-system-notes) | OS interview prep notes across 20 topics, with search and dark mode |
+| **HabitFlow** | [Live](https://habbitflow.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/HabitFlow) | Cross-platform habit tracker with streaks, a monthly grid and consistency analytics |
+| **Expense Tracker** | [Live](https://exptracker.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/expense-tracker) | Personal and shared expenses with AI parsing, splits, balances, budgets and charts |
+| **SudokuForge** | [Live](https://sudoku-forge.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/SudokuForge) | Sudoku engine that generates valid puzzles in real time with backtracking and constraint satisfaction |
+| **S3Pixels** | [Live](https://s3.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/aws-s3-helper-dashboard) | Secure AWS S3 management across accounts with STS AssumeRole, no stored access keys |
 
 ---
 
@@ -257,7 +275,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 
 | Package | Registry | What it does |
 |---|---|---|
-| **[memmix](https://github.com/RaghavOG/Memmix)** | [![npm](https://img.shields.io/npm/v/memmix?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/memmix) [![PyPI](https://img.shields.io/pypi/v/memmix?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/memmix/) | CLI to collect, redact and sync AI coding conversations from Antigravity, Claude Code and OpenAI Codex to your own private GitHub repo, MongoDB or PostgreSQL. Node and Python CLIs plus a Next.js dashboard. |
+| **[memmix](https://memmix.raghavsingla.tech/)** | [![npm](https://img.shields.io/npm/v/memmix?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/memmix) [![PyPI](https://img.shields.io/pypi/v/memmix?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/memmix/) | CLI to collect, redact and sync AI coding conversations from Antigravity, Claude Code and OpenAI Codex to your own private GitHub repo, MongoDB or PostgreSQL. Node and Python CLIs plus a Next.js dashboard · [Live site](https://memmix.raghavsingla.tech/) |
 | **[rag-python](https://github.com/RaghavOG/rag-python)** | [![PyPI](https://img.shields.io/pypi/v/rag-python?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/rag-python/) | Production-grade RAG for Python: document ingestion, hybrid search, streaming, multi-LLM and guardrails, with a CLI and Python API. |
 | **complete-auth-system** | [![npm](https://img.shields.io/npm/v/complete-auth-system?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/complete-auth-system) | CLI that sets up a full auth system for MERN projects: registration, email verification, 2FA, OTP login and account lockout. |
 | **mern-vite-shadcn-template** | [![npm](https://img.shields.io/npm/v/mern-vite-shadcn-template?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/mern-vite-shadcn-template) | MERN stack template with frontend and backend boilerplate. |
@@ -270,6 +288,10 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 
 | Project | Stack | Summary |
 |---|---|---|
+| **[agent-skills](https://github.com/RaghavOG/agent-skills)** | JavaScript | 30 practical agent skills for Claude Code, Codex, Cursor and Antigravity |
+| **[github-workflows-templates](https://github.com/RaghavOG/github-workflows-templates)** | JavaScript, GitHub Actions | Reusable workflows, composite actions and a zero-dependency npx CLI for Node, Python, Go, Java, Docker and Helm |
+| **[Trimly](https://github.com/RaghavOG/Trimly)** | TypeScript, Redis, Kafka, PostgreSQL | Scalable URL shortener with distributed ID generation, Base62, Redis caching and async analytics |
+| **[Rendrift](https://github.com/RaghavOG/rendrift)** | TypeScript, FFmpeg | Video pipeline that transcodes in parallel to 1080p/720p/480p/360p and builds an HLS adaptive bitrate stream |
 | **DeepDSA** | Next.js, Redis, PostgreSQL, MongoDB, Judge0, Docker | AI competitive programming platform with an AI voice interviewer and real-time code execution |
 | **DevOps Agent** | LangGraph, LangSmith, MCP, AWS, Docker, Kubernetes | LLM-driven agent for natural-language deployments across AWS, GCP and Azure |
 | **Justifi** | LangGraph, RAG, MCP | Agentic legal assistant with RAG and citations over 10,000+ documents |
