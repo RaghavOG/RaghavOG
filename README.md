@@ -287,7 +287,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 |---|---|---|
 | **CSVee** | [Live](https://csvee.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/csv-viewer) | Infinite 2D canvas workspace for CSVs: view 500k+ rows, visually join tables and evaluate formulas, all client-side |
 | **Toolsly** | [Live](https://toolsly.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/Toolsly) | Local-first workspace of 70+ developer tools (JSON, Base64, JWT, regex and more) that run in the browser |
-| **memmix** | [Live](https://memmix.raghavsingla.tech/) | Archive and handoff hub for AI coding conversations across tools and devices |
+| **memmix** | [Live](https://memmix.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/Memmix) | Archive and handoff hub for AI coding conversations across tools and devices |
 | **PrepTrack** | [Live](https://preptrack.raghavsingla.tech/) | Interview prep cockpit for DSA, low- and high-level system design, a private notes vault and spaced repetition |
 | **SQL Labs** | [Live](https://sql.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/sql-labs) | Interactive SQL learning playground with guided lessons, sandboxed queries and instant feedback |
 | **HabitFlow** | [Live](https://habbitflow.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/HabitFlow) | Cross-platform habit tracker with streaks, a monthly grid and consistency analytics |
