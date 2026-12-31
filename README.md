@@ -251,7 +251,13 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - Messages, files up to 10 GB, voice and video calls and screen sharing directly between browsers, with no sign-up and no application database holding conversations.
 - Large files move in 1 MB parts with a SHA-256 check per part, plus pause and resume.
 
-### 🗺️ Wayrune: Codebase Mapping Plugin for Coding Agents
+### 🎁 [YaArchive: WhatsApp Chat Wrapped](https://yaarchive.vercel.app)
+<sub>Next.js · React · TypeScript · 🌐 [Live](https://yaarchive.vercel.app)</sub>
+
+- Turns a WhatsApp chat export into an animated, story-style recap: top texters, reply times, streaks, emojis and awards.
+- The chat is read in the browser and never uploaded.
+
+### 🗺️ [Wayrune: Codebase Mapping Plugin for Coding Agents](https://github.com/RaghavOG/wayrune)
 <sub>TypeScript · Claude Code · Codex · Antigravity</sub>
 
 - Maps a legacy repository into source-cited Markdown so people and coding agents know where to look, and keeps it current from later commits.
@@ -367,7 +373,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://raghavsingla.tech)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/RaghavOG)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/raghav_0728)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@04raghavsingla28)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://raghavog.medium.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:04raghavsingla28@gmail.com)
 
 <sub>💻 Dell G15 · NVIDIA RTX 3060 · Windows + Ubuntu</sub>
