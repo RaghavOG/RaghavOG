@@ -245,12 +245,6 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - Stores API keys, database URLs and passwords encrypted on the client, so the server never receives a readable secret.
 - Ships as a web app, Node.js and Python packages, a CLI and an MCP server that lets AI agents work with secret names instead of values.
 
-### 💬 [Prytxt: Peer-to-Peer Chat in the Browser](https://prytxt.vercel.app)
-<sub>WebRTC · PWA · 🌐 [Live](https://prytxt.vercel.app)</sub>
-
-- Messages, files up to 10 GB, voice and video calls and screen sharing directly between browsers, with no sign-up and no application database holding conversations.
-- Large files move in 1 MB parts with a SHA-256 check per part, plus pause and resume.
-
 ### 🎁 [YaArchive: WhatsApp Chat Wrapped](https://yaarchive.vercel.app)
 <sub>Next.js · React · TypeScript · 🌐 [Live](https://yaarchive.vercel.app)</sub>
 
@@ -273,6 +267,41 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - A work journal for developers: log bugs, tasks and notes per repo, import repositories and work items from GitHub or Azure DevOps, then ask *"did I ever fix a bug like this?"* and get cited answers.
 - GraphRAG with LLM-based entity and relation extraction, dense + BM25 retrieval with RRF, reranking and multi-hop graph traversal, plus an MCP server so AI agents log work to the right item.
 
+### 🔗 [Trimly: Scalable URL Shortener](https://github.com/RaghavOG/Trimly)
+<sub>TypeScript · Redis · PostgreSQL · Docker</sub>
+
+- Separate API, redirect, ID, analytics and auth services with Base62 Snowflake IDs, Redis caching and asynchronous click analytics.
+
+### 🗂️ [Memmix: AI Coding Chat Archive & Handoff](https://github.com/RaghavOG/Memmix)
+<sub>TypeScript · Python · SQLite FTS5 · 🌐 [Live](https://memmix.raghavsingla.tech) · 📦 [npm](https://www.npmjs.com/package/memmix) · [PyPI](https://pypi.org/project/memmix/)</sub>
+
+- Reads AI coding tool history, removes secrets, and lets you search it, sync it to storage you own and continue a chat in another tool.
+
+### 🧠 Recall Agent: Support Agent with Memory
+<sub>TypeScript · RAG · Semantic Cache</sub>
+
+- Answers from product documentation with sources, remembers the people it talks to, uses tools and reuses answers to similar questions.
+
+### 🌆 [IRAYA 3D: Open-World City in the Browser](https://iraya.raghavsingla.tech)
+<sub>Next.js · Three.js · Rapier · WebRTC · 🌐 [Live](https://iraya.raghavsingla.tech) · 💻 [Code](https://github.com/RaghavOG/3d-world)</sub>
+
+- A procedurally generated 3D city with driving, mini-games, two-player online play and an MCP server so AI agents can control the game.
+
+### 📡 Pulsefy: Distributed Uptime Monitoring
+<sub>Fastify · Kafka · BullMQ · Redis · PostgreSQL · [Case study](https://raghavsingla.tech/projects/pulsefy)</sub>
+
+- Checks API endpoints, micro-batches telemetry through Kafka, detects P99 latency anomalies and sends alerts on several channels.
+
+### 🧪 DeepDSA: AI Interview & Coding Platform
+<sub>Next.js · Redis · PostgreSQL · Judge0 · [Case study](https://raghavsingla.tech/projects/deepdsa)</sub>
+
+- AI voice interviewer with real-time code execution for technical interview practice.
+
+### ⚡ [NanoReq: Lightweight HTTP Client](https://www.npmjs.com/package/nanoreq)
+<sub>TypeScript · 📦 [npm](https://www.npmjs.com/package/nanoreq)</sub>
+
+- A zero-dependency fetch wrapper with an Axios-like API and interceptors.
+
 ### ☁️ [S3Pixels: AWS S3 & EC2 Agent](https://s3.raghavsingla.tech/)
 <sub>TypeScript · Next.js · AWS SDK · Redis · 🌐 [Live](https://s3.raghavsingla.tech/) · 💻 [Code](https://github.com/RaghavOG/aws-s3-helper-dashboard)</sub>
 
@@ -289,6 +318,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 | **Toolsly** | [Live](https://toolsly.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/Toolsly) | Local-first workspace of 70+ developer tools (JSON, Base64, JWT, regex and more) that run in the browser |
 | **memmix** | [Live](https://memmix.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/Memmix) | Archive and handoff hub for AI coding conversations across tools and devices |
 | **PrepTrack** | [Live](https://preptrack.raghavsingla.tech/) | Interview prep cockpit for DSA, low- and high-level system design, a private notes vault and spaced repetition |
+| **Prytxt** | [Live](https://prytxt.vercel.app) | Peer-to-peer chat, calls and large file transfer in the browser |
 | **SQL Labs** | [Live](https://sql.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/sql-labs) | Interactive SQL learning playground with guided lessons, sandboxed queries and instant feedback |
 | **HabitFlow** | [Live](https://habbitflow.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/HabitFlow) | Cross-platform habit tracker with streaks, a monthly grid and consistency analytics |
 | **Expense Tracker** | [Live](https://exptracker.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/expense-tracker) | Personal and shared expenses with AI parsing, splits, balances, budgets and charts |
@@ -303,6 +333,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 |---|---|---|
 | **[memmix](https://memmix.raghavsingla.tech/)** | [![npm](https://img.shields.io/npm/v/memmix?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/memmix) [![PyPI](https://img.shields.io/pypi/v/memmix?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/memmix/) | CLI to collect, redact and sync AI coding conversations from Antigravity, Claude Code and OpenAI Codex to your own private GitHub repo, MongoDB or PostgreSQL. Node and Python CLIs plus a Next.js dashboard · [Live site](https://memmix.raghavsingla.tech/) |
 | **[stashkey](https://stashkey.vercel.app)** | [![npm](https://img.shields.io/npm/v/stashkey?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/stashkey) [![PyPI](https://img.shields.io/pypi/v/stashkey-sdk?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/stashkey-sdk/) | Node.js and Python clients that read secrets from a Stashkey server and decrypt them locally. |
+| **[nanoreq](https://www.npmjs.com/package/nanoreq)** | [![npm](https://img.shields.io/npm/v/nanoreq?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/nanoreq) | Zero-dependency fetch wrapper with an Axios-like API. |
 | **[rag-python](https://github.com/RaghavOG/rag-python)** | [![PyPI](https://img.shields.io/pypi/v/rag-python?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/rag-python/) | Production-grade RAG for Python: document ingestion, hybrid search, streaming, multi-LLM and guardrails, with a CLI and Python API. |
 | **complete-auth-system** | [![npm](https://img.shields.io/npm/v/complete-auth-system?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/complete-auth-system) | CLI that sets up a full auth system for MERN projects: registration, email verification, 2FA, OTP login and account lockout. |
 | **mern-vite-shadcn-template** | [![npm](https://img.shields.io/npm/v/mern-vite-shadcn-template?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/mern-vite-shadcn-template) | MERN stack template with frontend and backend boilerplate. |
@@ -317,9 +348,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 |---|---|---|
 | **[agent-skills](https://github.com/RaghavOG/agent-skills)** | JavaScript | 30 practical agent skills for Claude Code, Codex, Cursor and Antigravity |
 | **[github-workflows-templates](https://github.com/RaghavOG/github-workflows-templates)** | JavaScript, GitHub Actions | Reusable workflows, composite actions and a zero-dependency npx CLI for Node, Python, Go, Java, Docker and Helm |
-| **[Trimly](https://github.com/RaghavOG/Trimly)** | TypeScript, Redis, Kafka, PostgreSQL | Scalable URL shortener with distributed ID generation, Base62, Redis caching and async analytics |
 | **[Rendrift](https://github.com/RaghavOG/rendrift)** | TypeScript, FFmpeg | Video pipeline that transcodes in parallel to 1080p/720p/480p/360p and builds an HLS adaptive bitrate stream |
-| **DeepDSA** | Next.js, Redis, PostgreSQL, MongoDB, Judge0, Docker | AI competitive programming platform with an AI voice interviewer and real-time code execution |
 | **DevOps Agent** | LangGraph, LangSmith, MCP, AWS, Docker, Kubernetes | LLM-driven agent for natural-language deployments across AWS, GCP and Azure |
 | **Justifi** | LangGraph, RAG, MCP | Agentic legal assistant with RAG and citations over 10,000+ documents |
 | **Skillzy** | Next.js, MongoDB, Gemini AI | Freelance marketplace with AI skill verification and Stripe payments |
