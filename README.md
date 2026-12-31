@@ -251,7 +251,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - Turns a WhatsApp chat export into an animated, story-style recap: top texters, reply times, streaks, emojis and awards.
 - The chat is read in the browser and never uploaded.
 
-### 🗺️ [Wayrune: Codebase Mapping Plugin for Coding Agents](https://github.com/RaghavOG/wayrune)
+### 🗺️ Wayrune: Codebase Mapping Plugin for Coding Agents
 <sub>TypeScript · Claude Code · Codex · Antigravity</sub>
 
 - Maps a legacy repository into source-cited Markdown so people and coding agents know where to look, and keeps it current from later commits.
