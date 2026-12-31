@@ -5,9 +5,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=2196F3&center=true&vCenter=true&width=520&lines=Generative+AI+Engineer;Building+Agentic+AI+%26+Multi-Agent+Systems;RAG+%C2%B7+GraphRAG+%C2%B7+LLMOps;Kubernetes+%26+Cloud-Native+Infra;Technical+Writer+%26+Blogger;Shipping+Production+AI+Systems" alt="Typing SVG" />
 
 <p>
-  <a href="https://www.raghavsingla.tech"><img src="https://img.shields.io/badge/Portfolio-raghavsingla.tech-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://raghavsingla.tech"><img src="https://img.shields.io/badge/Portfolio-raghavsingla.tech-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/singlaraghav"><img src="https://img.shields.io/badge/LinkedIn-singlaraghav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.raghavsingla.tech/blog"><img src="https://img.shields.io/badge/Blog-Read-FF5722?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
+  <a href="https://raghavsingla.tech/blog"><img src="https://img.shields.io/badge/Blog-Read-FF5722?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog" /></a>
   <a href="mailto:04raghavsingla28@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -22,7 +22,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - 💼 **Software Engineer Intern** at **Bajaj Finserv Health** *(May 2026 – Present)*: shipping MedPal, an AI pharmacy assistant with 50+ LLM tools
 - 🔭 Currently building **Forge**, an agentic AI coding harness that turns a bug report into a tested pull request
 - 🎓 **B.E. in CSE (AI)** at **Chitkara University** *(Aug 2023 – June 2027)* · CGPA **9.03**
-- ✍️ Technical blogger at **[raghavsingla.tech/blog](https://www.raghavsingla.tech/blog)**, explaining how real systems work under the hood
+- ✍️ Technical blogger at **[raghavsingla.tech/blog](https://raghavsingla.tech/blog)**, explaining how real systems work under the hood
 - 💬 Ask me about **AI Agents, LangGraph, MCP, RAG & GraphRAG, LLM Evals, Next.js, Kubernetes, ArgoCD, System Design**
 - ⚡ Fun fact: **I love listening to music while coding!**
 
@@ -239,6 +239,28 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - MCP server that lets agents search, load and call approved Python functions on demand; an AST-based analyzer generates tool schemas and flags data-changing code without executing it.
 - In a 100-tool benchmark, cut tokens per task by **84%** and raised correct tool calls from 75.6% to **88.9%**; top-5 retrieval hit **98.5%** across 1,000 tools.
 
+### 🔐 [Stashkey: End-to-End Encrypted Secrets Manager](https://stashkey.vercel.app)
+<sub>Node.js · Python · CLI · MCP · 🌐 [Live](https://stashkey.vercel.app) · 📦 [npm](https://www.npmjs.com/package/stashkey) · [PyPI](https://pypi.org/project/stashkey-sdk/)</sub>
+
+- Stores API keys, database URLs and passwords encrypted on the client, so the server never receives a readable secret.
+- Ships as a web app, Node.js and Python packages, a CLI and an MCP server that lets AI agents work with secret names instead of values.
+
+### 💬 [Prytxt: Peer-to-Peer Chat in the Browser](https://prytxt.vercel.app)
+<sub>WebRTC · PWA · 🌐 [Live](https://prytxt.vercel.app)</sub>
+
+- Messages, files up to 10 GB, voice and video calls and screen sharing directly between browsers, with no sign-up and no application database holding conversations.
+- Large files move in 1 MB parts with a SHA-256 check per part, plus pause and resume.
+
+### 🗺️ Wayrune: Codebase Mapping Plugin for Coding Agents
+<sub>TypeScript · Claude Code · Codex · Antigravity</sub>
+
+- Maps a legacy repository into source-cited Markdown so people and coding agents know where to look, and keeps it current from later commits.
+
+### 🎬 Video Studio: Fact-Checked AI Video Pipeline
+<sub>Python · FFmpeg · Headless browser rendering</sub>
+
+- Turns a topic into a narrated, animated video: every fact must carry a quote found on a downloaded page, and money is reserved before each paid call.
+
 ### 📓 [DevLogger: GenAI Work Journal with GraphRAG](https://github.com/RaghavOG/dev-logger)
 <sub>RAG · GraphRAG · HNSW · BM25 · MCP · GitHub & Azure DevOps</sub>
 
@@ -262,8 +284,6 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 | **memmix** | [Live](https://memmix.raghavsingla.tech/) | Archive and handoff hub for AI coding conversations across tools and devices |
 | **PrepTrack** | [Live](https://preptrack.raghavsingla.tech/) | Interview prep cockpit for DSA, low- and high-level system design, a private notes vault and spaced repetition |
 | **SQL Labs** | [Live](https://sql.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/sql-labs) | Interactive SQL learning playground with guided lessons, sandboxed queries and instant feedback |
-| **System Design Notes** | [Live](https://systemdesign.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/system-design-notes) | System design study notes in 12 progressive steps, from fundamentals to real-world case studies |
-| **Operating Systems Notes** | [Live](https://os.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/operating-system-notes) | OS interview prep notes across 20 topics, with search and dark mode |
 | **HabitFlow** | [Live](https://habbitflow.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/HabitFlow) | Cross-platform habit tracker with streaks, a monthly grid and consistency analytics |
 | **Expense Tracker** | [Live](https://exptracker.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/expense-tracker) | Personal and shared expenses with AI parsing, splits, balances, budgets and charts |
 | **SudokuForge** | [Live](https://sudoku-forge.raghavsingla.tech/) · [Code](https://github.com/RaghavOG/SudokuForge) | Sudoku engine that generates valid puzzles in real time with backtracking and constraint satisfaction |
@@ -276,6 +296,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 | Package | Registry | What it does |
 |---|---|---|
 | **[memmix](https://memmix.raghavsingla.tech/)** | [![npm](https://img.shields.io/npm/v/memmix?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/memmix) [![PyPI](https://img.shields.io/pypi/v/memmix?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/memmix/) | CLI to collect, redact and sync AI coding conversations from Antigravity, Claude Code and OpenAI Codex to your own private GitHub repo, MongoDB or PostgreSQL. Node and Python CLIs plus a Next.js dashboard · [Live site](https://memmix.raghavsingla.tech/) |
+| **[stashkey](https://stashkey.vercel.app)** | [![npm](https://img.shields.io/npm/v/stashkey?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/stashkey) [![PyPI](https://img.shields.io/pypi/v/stashkey-sdk?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/stashkey-sdk/) | Node.js and Python clients that read secrets from a Stashkey server and decrypt them locally. |
 | **[rag-python](https://github.com/RaghavOG/rag-python)** | [![PyPI](https://img.shields.io/pypi/v/rag-python?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/rag-python/) | Production-grade RAG for Python: document ingestion, hybrid search, streaming, multi-LLM and guardrails, with a CLI and Python API. |
 | **complete-auth-system** | [![npm](https://img.shields.io/npm/v/complete-auth-system?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/complete-auth-system) | CLI that sets up a full auth system for MERN projects: registration, email verification, 2FA, OTP login and account lockout. |
 | **mern-vite-shadcn-template** | [![npm](https://img.shields.io/npm/v/mern-vite-shadcn-template?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/mern-vite-shadcn-template) | MERN stack template with frontend and backend boilerplate. |
@@ -296,8 +317,8 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 | **DevOps Agent** | LangGraph, LangSmith, MCP, AWS, Docker, Kubernetes | LLM-driven agent for natural-language deployments across AWS, GCP and Azure |
 | **Justifi** | LangGraph, RAG, MCP | Agentic legal assistant with RAG and citations over 10,000+ documents |
 | **Skillzy** | Next.js, MongoDB, Gemini AI | Freelance marketplace with AI skill verification and Stripe payments |
-| **LogoGenix** | Hugging Face, Gemini, Clerk | AI logo generator · [logo-genix.vercel.app](https://logo-genix.vercel.app) |
-| **HackWithHer** | Next.js, MongoDB, Cloudinary | National hackathon site for 500+ participants · [hack-with-her.in](https://hack-with-her.in/) |
+| **LogoGenix** | Hugging Face, Gemini, Clerk | AI logo generator |
+| **HackWithHer** | Next.js, MongoDB, Cloudinary | National hackathon site for 500+ participants |
 
 </details>
 
@@ -307,15 +328,15 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 
 | Title | Topics |
 |---|---|
-| [How OTP Authentication Works in Real Systems](https://www.raghavsingla.tech/blog/how-otp-authentication-works-in-real-systems) | Security, Backend Architecture |
-| [How QR Codes Actually Store Information](https://www.raghavsingla.tech/blog/how-qr-codes-actually-store-information) | Encoding, Data Structures |
-| [How Google Authenticator Codes Work Without Internet](https://www.raghavsingla.tech/blog/how-google-authenticator-codes-work-without-internet) | 2FA, TOTP, Cryptography |
-| [How Tor Browser Works](https://www.raghavsingla.tech/blog/how-tor-browser-works) | Networking, Privacy, Security |
-| [The Tech Behind UUIDs](https://www.raghavsingla.tech/blog/the-tech-behind-uuids) | System Design, Distributed Systems |
-| [Git Demystified: How It Tracks, Stores, and Merges Your Code](https://www.raghavsingla.tech/blog/git-demystified) | Version Control, Data Structures |
-| [How Google Docs Works](https://www.raghavsingla.tech/blog/how-google-docs-works) | Real-time Collaboration, System Design |
+| [How OTP Authentication Works in Real Systems](https://raghavsingla.tech/blog/how-otp-authentication-works-in-real-systems) | Security, Backend Architecture |
+| [How QR Codes Actually Store Information](https://raghavsingla.tech/blog/how-qr-codes-actually-store-information) | Encoding, Data Structures |
+| [How Google Authenticator Codes Work Without Internet](https://raghavsingla.tech/blog/how-google-authenticator-codes-work-without-internet) | 2FA, TOTP, Cryptography |
+| [How Tor Browser Works](https://raghavsingla.tech/blog/how-tor-browser-works) | Networking, Privacy, Security |
+| [The Tech Behind UUIDs](https://raghavsingla.tech/blog/the-tech-behind-uuids) | System Design, Distributed Systems |
+| [Git Demystified: How It Tracks, Stores, and Merges Your Code](https://raghavsingla.tech/blog/git-demystified) | Version Control, Data Structures |
+| [How Google Docs Works](https://raghavsingla.tech/blog/how-google-docs-works) | Real-time Collaboration, System Design |
 
-📚 **All posts:** [raghavsingla.tech/blog](https://www.raghavsingla.tech/blog)
+📚 **All posts:** [raghavsingla.tech/blog](https://raghavsingla.tech/blog)
 
 ---
 
@@ -324,7 +345,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 - 🏅 **Finalist**, HackIndia Web3 Hackathon
 - 🥇 **SIH 2023** College Level Round Qualifier
 - 🎤 Delivered an internal tech talk on AI engineering to **50+ engineers** at Bajaj Finserv Health
-- 📦 Published **memmix** (npm + PyPI), **rag-python** (PyPI) and **4 npm developer toolkits** with **1,000+ downloads**
+- 📦 Published **memmix** and **stashkey** (npm + PyPI), **rag-python** (PyPI) and **4 npm developer toolkits** with **1,000+ downloads**
 
 ---
 
@@ -343,7 +364,7 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/singlaraghav)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.raghavsingla.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://raghavsingla.tech)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/RaghavOG)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/raghav_0728)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@04raghavsingla28)
