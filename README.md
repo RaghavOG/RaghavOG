@@ -217,6 +217,13 @@ I'm a **Generative AI Engineer** building production **Agentic AI**, **multi-age
 
 ## 🚀 Featured Projects
 
+### 🛡️ [SentinelBank: Security-Hardened Banking Agent](https://github.com/RaghavOG/sentinelbank)
+
+`Python` · `LangGraph` · `FastAPI` · `SQLite` · `Next.js`
+
+- A banking support agent built to be attacked, then defended: a guard node checks every tool call (authorization, intent judge, injection scanning, PII masking).
+- With guards, attacks stopped rose from **61.8% to 100%** on 105 cases and 60% to 100% on 40 unseen attacks, with no real requests blocked (one trial per case, mock bank).
+
 ### 🛠️ Forge: Agentic AI Coding Harness
 <sub>Python · LiteLLM · LangGraph · FastAPI · Docker · PostgreSQL/SQLite · Next.js · TypeScript</sub>
 
